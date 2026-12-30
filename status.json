@@ -1,0 +1,11 @@
+{
+  "name": "BaseballStatsKit",
+  "slug": "baseballstatskit",
+  "topic": "零依赖 Python 棒球数据统计工具：打击/投球/守备指标与投球局数 .1/.2 记法解析",
+  "stage": "待发布",
+  "progress": 100,
+  "tests_passed": 37,
+  "tests_total": 37,
+  "updated_at": "2026-12-30T17:07:11+08:00",
+  "note": "完成：去重无重复（本地396个name+指定7个，web搜索GitHub精确名未见同名）；37/37测试通过且全新复制复跑通过；三语README、MIT、3条Angular提交、无远程，未发布"
+}
